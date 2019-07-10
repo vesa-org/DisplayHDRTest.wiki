@@ -1,0 +1,1 @@
+This project is the source repository for the VESA DisplayHDR compliance test app. This app generates test patterns for verifying that HDR displays meet the requirements of the DisplayHDR logo programs.
